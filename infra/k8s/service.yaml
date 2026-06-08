@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: ecstatic-euclid-2c14300ed3-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: ecstatic-euclid-2c14300ed3
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
